@@ -1,1 +1,2 @@
-# twiggy-genie (Competition Problem)
+# twiggy-genie (AI-powered conversational food ordering platform)
+
