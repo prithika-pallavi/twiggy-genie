@@ -1,0 +1,2 @@
+# PyCharm looks for this file when you open the project, and offers to install everything in it.
+-r backend/requirements-dev.txt
