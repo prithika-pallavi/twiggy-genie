@@ -1,0 +1,36 @@
+/* Only the parts of the fonts this site needs. A first visit downloads about 60 KB instead of 850 KB.
+   The files come from the fontsource packages. unicode-range tells the browser which letters each file is for. */
+
+@font-face {
+  font-family: "Anek";
+  src: url("../node_modules/@fontsource-variable/anek-devanagari/files/anek-devanagari-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 800;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212, U+2215;
+}
+
+/* The rupee sign */
+@font-face {
+  font-family: "Anek";
+  src: url("../node_modules/@fontsource-variable/anek-devanagari/files/anek-devanagari-latin-ext-wght-normal.woff2") format("woff2");
+  font-weight: 100 800;
+  font-display: swap;
+  unicode-range: U+20B9;
+}
+
+/* Hindi letters. Only downloaded when somebody writes or speaks Hindi. */
+@font-face {
+  font-family: "Anek";
+  src: url("../node_modules/@fontsource-variable/anek-devanagari/files/anek-devanagari-devanagari-wght-normal.woff2") format("woff2");
+  font-weight: 100 800;
+  font-display: swap;
+  unicode-range: U+0900-097F, U+200C-200D, U+25CC, U+A8FB;
+}
+
+@font-face {
+  font-family: "Yatra One";
+  src: url("../node_modules/@fontsource/yatra-one/files/yatra-one-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00FF, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026;
+}
